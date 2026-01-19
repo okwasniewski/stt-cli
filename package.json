@@ -1,0 +1,49 @@
+{
+  "name": "@okw/stt",
+  "version": "1.0.0",
+  "description": "Text to Speech CLI using ElevenLabs API",
+  "keywords": [
+    "text",
+    "to",
+    "speech",
+    "cli",
+    "elevenlabs",
+    "tts"
+  ],
+  "homepage": "https://github.com/okwasniewski/stt#readme",
+  "bugs": {
+    "url": "https://github.com/okwasniewski/stt/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/okwasniewski/stt.git"
+  },
+  "license": "MIT",
+  "author": "Oskar Kwasniewski",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "stt": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.32.0",
+    "commander": "^14.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.7",
+    "typescript": "^5.8.3",
+    "vitest": "^4.0.17"
+  }
+}
